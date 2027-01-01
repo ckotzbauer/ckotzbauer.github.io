@@ -1,1 +1,0 @@
-import{G as e}from"./client.Drf0s80g.js";e();
